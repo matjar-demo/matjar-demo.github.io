@@ -373,7 +373,7 @@ function viewProduct(id){
     return '<button class="chip' + (off?' off':'') + '" data-size="' + s + '"' + (off?' disabled':'') + '>' + s + '</button>';
   }).join('');
   const oldPrice = p.old ? '<s>' + money(p.old) + '</s>' : '';
-  const save = p.old ? '<div class="save">خصم ' + disc(p) + '% · توفير ' + (p.old - p.p) + ' ج.م</div>' : '';
+  const save = p.old ? '<div class="save">توفير ' + (p.old - p.p) + ' ج.م على السعر الأصلي</div>' : '';
   return '<div class="pdp">' +
     '<div class="topbar"><a href="#/c/' + encodeURIComponent(p.cat) + '" aria-label="رجوع"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a>' +
       '<span class="crumb">' + esc(p.cat) + '</span></div>' +
