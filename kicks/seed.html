@@ -1,4 +1,4 @@
 <!doctype html><meta charset="utf-8"><script>
 localStorage.setItem('ds-cart', JSON.stringify([{id:'baby-pink',n:'بوت جلو وردي',p:750,size:26,q:1},{id:'star-black',n:'سنيكرز سوبرستار أسود',p:800,size:29,q:2}]));
-location.replace('/' + (location.hash || '#/cart'));
+location.replace(location.pathname.replace(/seed\.html$/, '') + (location.hash || '#/cart'));
 </script>
