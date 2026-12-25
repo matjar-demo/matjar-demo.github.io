@@ -305,7 +305,7 @@ const total = () => cart.reduce((a,i)=>a + i.p * i.q, 0);
 
 function card(p){
   const meta = esc(p.cat) + (p.tag ? ' · ' + esc(p.tag) : '');
-  const old = p.old ? '<s>' + money(p.old) + '</s><em dir="ltr">-' + disc(p) + '%</em>' : '';
+  const old = p.old ? '<s>' + money(p.old) + '</s>' : '';
   return '<a class="card" href="#/p/' + p.id + '">' +
     '<div class="ph"><img src="shoe/' + p.imgs[0] + '.jpg" alt="' + esc(p.n) + '" loading="lazy"></div>' +
     '<div class="brand">' + meta + '</div>' +
@@ -455,6 +455,7 @@ function render(){
   const parts = h.split("/");
   const navEl = document.getElementById("nav");
   document.body.classList.remove("pdp-on");
+  window.scrollTo(0,0);
   if(h.startsWith("p/")){
     navEl.style.display = "none";
     app.innerHTML = viewProduct(parts[1]);
